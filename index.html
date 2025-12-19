@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Appointment Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="brand-header">
+            <img src="images/logo.jpeg" alt="Clinic logo" class="logo">
+            <div class="brand-text">
+                <h1>Dr. Sasi Wellness Center</h1>
+                <p class="subtitle">Hospital Meetings / Camps Record</p>
+            </div>
+        </div>
+
+        <form id="appointmentForm">
+            <div class="form-group">
+                <label>Company / Hospital Name</label>
+                <input type="text" id="company" required>
+            </div>
+
+            <div class="form-group">
+                <label>Location</label>
+                <input type="text" id="location" required>
+            </div>
+
+            <div class="form-group">
+                <label>Date</label>
+                <input type="date" id="date" required>
+            </div>
+
+            <div class="form-group">
+                <label>Timing</label>
+                <div class="filter-input-row">
+                    <input type="time" id="fromTime" required>
+                    <input type="time" id="toTime" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="purpose">Purpose</label>
+                <input id="purpose" list="purposeOptions" placeholder="Select or type purpose" required>
+                <datalist id="purposeOptions">
+                    <option value="Camp"></option>
+                    <option value="Wellness Talk"></option>
+                    <option value="Meeting"></option>
+                    <option value="Other"></option>
+                </datalist>
+            </div>
+
+            <div class="form-group">
+                <label>Contact Person</label>
+                <input type="text" id="contact" required>
+            </div>
+
+            <div class="form-group">
+                <label for="notes">Notes (optional)</label>
+                <textarea id="notes" rows="3" placeholder="Any additional details"></textarea>
+            </div>
+
+            <button type="submit">Save Appointment</button>
+        </form>
+
+        <div class="calendar-section">
+            <h2>Calendar View</h2>
+            <div class="calendar-header">
+                <button type="button" id="prevMonth">&#8592;</button>
+                <span id="currentMonth"></span>
+                <button type="button" id="nextMonth">&#8594;</button>
+            </div>
+            <div class="calendar-grid" id="calendarGrid"></div>
+        </div>
+
+        <div class="records-header">
+            <div class="records-title">
+                <h2>All Appointments</h2>
+                <span class="records-subtitle">View all saved appointments or filter by date</span>
+            </div>
+            <div class="filter-controls">
+                <label for="filterDate">Filter by date</label>
+                <div class="filter-input-row">
+                    <input type="date" id="filterDate">
+                    <button type="button" id="clearFilter">Clear</button>
+                </div>
+            </div>
+            <div class="filter-controls">
+                <label for="filterStatus">Status</label>
+                <select id="filterStatus">
+                    <option value="all">All</option>
+                    <option value="pending">Pending</option>
+                    <option value="completed">Completed</option>
+                </select>
+            </div>
+            <button type="button" id="exportAppointments" class="export-btn">Export Appointments</button>
+        </div>
+
+        <div id="records"></div>
+
+        <h2>Completed Appointments</h2>
+        <div class="completed-header">
+            <span class="records-subtitle">All tasks marked as completed</span>
+            <div class="completed-actions">
+                <label class="bulk-label">
+                    <input type="checkbox" id="selectAllCompleted">
+                    Select all
+                </label>
+                <button type="button" id="deleteSelectedCompleted">Delete selected</button>
+            </div>
+        </div>
+        <div id="completedRecords"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

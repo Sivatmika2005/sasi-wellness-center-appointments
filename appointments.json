@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1766146091309",
+    "company": "wagle",
+    "location": "arts clg",
+    "date": "2025-12-26",
+    "fromTime": "10:37",
+    "toTime": "19:37",
+    "purpose": "Meeting",
+    "contact": "22222222",
+    "notes": "",
+    "status": "pending"
+  },
+  {
+    "id": "1766147446405",
+    "company": "starcle",
+    "location": "sona",
+    "date": "2025-12-20",
+    "fromTime": "07:00",
+    "toTime": "21:00",
+    "purpose": "Meeting",
+    "contact": "8989898989",
+    "notes": "",
+    "status": "pending"
+  },
+  {
+    "id": "1766147502162",
+    "company": "rosy",
+    "location": "saradha cla",
+    "date": "2025-12-21",
+    "fromTime": "08:01",
+    "toTime": "21:01",
+    "purpose": "Wellness Talk",
+    "contact": "54545545454",
+    "notes": "",
+    "status": "completed"
+  },
+  {
+    "id": "1766147541979",
+    "company": "gagy",
+    "location": "metric road",
+    "date": "2025-12-24",
+    "fromTime": "08:02",
+    "toTime": "20:02",
+    "purpose": "Camp",
+    "contact": "334334344",
+    "notes": "",
+    "status": "completed"
+  }
+]
